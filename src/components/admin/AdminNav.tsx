@@ -4,7 +4,6 @@ import {
     Shield, Settings, LogOut, ExternalLink, Navigation,
     Package, FileArchive, PenLine, ChevronRight, Home, Sparkles, Palette,
     Building2, LayoutDashboard, Layers, Stethoscope, MapPin, ListTree,
-    CreditCard, Plug, Smartphone,
 } from 'lucide-react';
 
 interface NavItem {
@@ -93,7 +92,7 @@ export default function AdminNav({ activeSection = '', extraItems = [] }: AdminN
                 <div className="mb-5" role="group" aria-labelledby="nav-site">
                     <p id="nav-site" className="text-[10px] font-bold text-adm-sidebar-muted uppercase tracking-[0.14em] px-3 mb-1.5">Conteúdo do site</p>
                     <NavLink item={{ label: 'Páginas do site', href: '/admin/paginas', icon: ListTree, section: 'paginas' }} active={activeSection === 'paginas'} />
-                    <NavLink item={{ label: 'Dados do site', href: '/admin/dados-clinica', icon: Building2, section: 'dados-clinica' }} active={activeSection === 'dados-clinica'} />
+                    <NavLink item={{ label: 'Dados da clínica', href: '/admin/dados-clinica', icon: Building2, section: 'dados-clinica' }} active={activeSection === 'dados-clinica'} />
                     <NavLink item={{ label: 'Home', href: '/admin/home', icon: LayoutDashboard, section: 'home' }} active={activeSection === 'home'} />
                     <NavLink item={{ label: 'Serviços', href: '/admin/pagina-servicos', icon: Layers, section: 'pagina-servicos' }} active={activeSection === 'pagina-servicos'} />
                     <NavLink item={{ label: 'Equipe', href: '/admin/pagina-equipe', icon: Users, section: 'pagina-equipe' }} active={activeSection === 'pagina-equipe'} />
@@ -115,14 +114,7 @@ export default function AdminNav({ activeSection = '', extraItems = [] }: AdminN
                     ))}
                 </div>
 
-                <div className="mb-5" role="group" aria-labelledby="nav-assinatura">
-                    <p id="nav-assinatura" className="text-[10px] font-bold text-adm-sidebar-muted uppercase tracking-[0.14em] px-3 mb-1.5">Assinatura</p>
-                    <NavLink item={{ label: 'Planos e preços', href: '/admin/planos', icon: CreditCard, section: 'planos' }} active={activeSection === 'planos'} />
-                    <NavLink item={{ label: 'Integrações', href: '/admin/integracoes', icon: Plug, section: 'integracoes' }} active={activeSection === 'integracoes'} />
-                    <NavLink item={{ label: 'App e download', href: '/admin/app', icon: Smartphone, section: 'app' }} active={activeSection === 'app'} />
-                </div>
-
-                <div className="mb-5" role="group" aria-labelledby="nav-config">
+                <div role="group" aria-labelledby="nav-config">
                     <p id="nav-config" className="text-[10px] font-bold text-adm-sidebar-muted uppercase tracking-[0.14em] px-3 mb-1.5">Configurações</p>
                     <NavLink item={{ label: 'Plugins', href: '/admin/plugins', icon: Package, section: 'plugins' }} active={activeSection === 'plugins'} />
                     <NavLink item={{ label: 'Configurações', href: '/admin/config', icon: Settings, section: 'config' }} active={activeSection === 'config'} />
