@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BlockRenderer from '../blocks/BlockRenderer.astro';
+import FaqSchema from '../components/seo/FaqSchema.astro';
+import page from '../data/page.json';
+import site from '../data/siteConfig.json';
+import type { Block } from '../blocks/types';
+const blocks = page.blocks as Block[];
+const faqBlock = blocks.find((b) => b.type === 'faq');
+const faqItems = (faqBlock?.props?.items as { question: string; answer: string }[] | undefined) ?? [];
+---
+<BaseLayout title={`${site.name} — acesso digital com ativação rápida`} description={site.description}>
+  {faqItems.length > 0 && <FaqSchema items={faqItems} />}
+  <BlockRenderer blocks={blocks} />
+  <section class="py-16 bg-soft">
+    <div class="container-x text-center">
+      <h2 class="text-2xl font-bold text-ink mb-4">Pronto para começar?</h2>
+      <p class="text-ink-muted mb-8 max-w-xl mx-auto">Teste grátis ou escolha um plano com desconto progressivo.</p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="/teste-gratis" class="btn-accent">Teste grátis</a>
+        <a href="/planos" class="btn-outline">Ver planos</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

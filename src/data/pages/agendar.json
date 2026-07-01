@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "title": "Assinar agora — Meu Player",
+    "description": "Escolha seu plano ou solicite teste grátis. Ativação rápida e suporte na instalação."
+  },
+  "blocks": [
+    {
+      "type": "pageHeader",
+      "props": {
+        "title": "Comece agora",
+        "description": "Teste grátis ou escolha um plano com desconto."
+      }
+    },
+    {
+      "type": "comoFunciona",
+      "props": {
+        "eyebrow": "Como funciona",
+        "title": "Três passos para começar.",
+        "steps": [
+          { "n": "01", "title": "Escolha o plano", "text": "Selecione o período e o número de conexões." },
+          { "n": "02", "title": "Ative sua conta", "text": "Pagamento seguro e liberação automática." },
+          { "n": "03", "title": "Instale o app", "text": "Siga o guia de download e comece a usar." }
+        ]
+      }
+    },
+    {
+      "type": "ctaContato",
+      "props": {
+        "eyebrow": "Pronto?",
+        "title": "Teste grátis ou veja os planos.",
+        "services": ["Teste grátis", "Ver planos", "Download", "Contato"]
+      }
+    }
+  ]
+}

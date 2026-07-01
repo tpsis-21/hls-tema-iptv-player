@@ -1,0 +1,18 @@
+{
+  "hero": {
+    "title": "Sua experiência digital começa aqui",
+    "desc": "Oferecemos acesso digital com catálogo completo, ativação rápida e suporte especializado. Nossa equipe acompanha você desde o teste grátis até a instalação no aparelho.",
+    "image": ""
+  },
+  "content": {
+    "missionTitle": "Nossa missão",
+    "missionText": "Facilitar o acesso ao entretenimento digital com planos flexíveis, ativação imediata e suporte humano quando você precisar.\n\nAcreditamos que a experiência deve ser simples: escolha o plano, receba suas credenciais e siga o guia de instalação.",
+    "teamTitle": "Suporte dedicado",
+    "teamText": "Nossa equipe está disponível para ajudar na instalação, configuração e dúvidas sobre planos. Atendimento via WhatsApp e e-mail, de segunda a sábado."
+  },
+  "seo": {
+    "title": "",
+    "description": "",
+    "image": ""
+  }
+}

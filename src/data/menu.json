@@ -1,0 +1,10 @@
+{
+  "items": [
+    { "label": "Início", "href": "/", "showCategories": false },
+    { "label": "Planos", "href": "/planos" },
+    { "label": "Teste grátis", "href": "/teste-gratis" },
+    { "label": "Download", "href": "/download" },
+    { "label": "Blog", "href": "/blog", "showCategories": true },
+    { "label": "Contato", "href": "/contato" }
+  ]
+}

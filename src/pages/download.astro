@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import site from '../data/siteConfig.json';
+const product = site.product ?? {};
+---
+<BaseLayout title={`Download — ${site.name}`} description={`Baixe e instale o ${site.name} no seu dispositivo.`}>
+  <section class="py-16">
+    <div class="container-x max-w-3xl prose prose-invert">
+      <h1>Download e instalação</h1>
+      <p>Siga os passos abaixo para instalar o aplicativo no seu dispositivo.</p>
+      <h2>Android (celular)</h2>
+      <ol>
+        <li>Abra a Play Store e busque o app oficial.</li>
+        {product.playStoreId && (
+          <li>
+            <a href={`https://play.google.com/store/apps/details?id=${product.playStoreId}`} target="_blank" rel="noopener noreferrer">
+              Instalar pela Play Store
+            </a>
+          </li>
+        )}
+      </ol>
+      <h2>TV Box / Fire TV</h2>
+      <ol>
+        <li>Instale o app Downloader na loja do dispositivo.</li>
+        {product.downloaderCodeGeneral && <li>Use o código Downloader: <strong>{product.downloaderCodeGeneral}</strong></li>}
+        {product.guruUrl && <li>Ou acesse: <a href={product.guruUrl}>{product.guruUrl}</a></li>}
+        {product.downloaderCodeTvBox && <li>Para TV Box, código alternativo: <strong>{product.downloaderCodeTvBox}</strong></li>}
+      </ol>
+      <p><a href="/contato" class="btn-accent inline-flex mt-4">Precisa de ajuda?</a></p>
+    </div>
+  </section>
+</BaseLayout>

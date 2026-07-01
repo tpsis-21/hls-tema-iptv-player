@@ -1,0 +1,28 @@
+---
+import site from '../../data/siteConfig.json';
+const path = Astro.url.pathname;
+const nav = [
+  { label: 'Início', href: '/' },
+  { label: 'Planos', href: '/planos' },
+  { label: 'Teste grátis', href: '/teste-gratis' },
+  { label: 'Download', href: '/download' },
+  { label: 'Contato', href: '/contato' },
+];
+const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
+const wa = site.whatsapp ? `https://wa.me/${site.whatsapp}` : '/contato';
+---
+<header class="sticky top-0 z-50 bg-bg/90 backdrop-blur border-b border-border">
+  <div class="container-x flex items-center justify-between h-16">
+    <a href="/" class="font-display text-xl font-bold text-primary">{site.name}</a>
+    <nav class="hidden md:flex items-center gap-7" aria-label="Principal">
+      {nav.map((n) => (
+        <a
+          href={n.href}
+          aria-current={isActive(n.href) ? 'page' : undefined}
+          class={`text-sm transition ${isActive(n.href) ? 'text-primary font-semibold' : 'text-ink-muted hover:text-primary'}`}
+        >{n.label}</a>
+      ))}
+    </nav>
+    <a href={wa} class="btn-accent text-sm hidden sm:inline-flex">{site.ctaLabel || 'Teste grátis'}</a>
+  </div>
+</header>

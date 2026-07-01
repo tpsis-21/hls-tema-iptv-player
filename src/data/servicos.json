@@ -1,0 +1,55 @@
+[
+  {
+    "slug": "instalacao-guiada",
+    "nome": "Instalação guiada",
+    "resumo": "Passo a passo para instalar o aplicativo em Android, TV Box, Fire TV e Smart TV.",
+    "topicos": [
+      {
+        "nivel": "h2",
+        "titulo": "Instalação em cada dispositivo",
+        "conteudo": "Cada aparelho tem um fluxo diferente. No celular Android, a instalação costuma ser pela loja oficial. Em TV Box e Fire TV, usamos o Downloader com código ou link direto.\n\nNossa página de download reúne todas as instruções atualizadas."
+      },
+      {
+        "nivel": "h2",
+        "titulo": "Suporte na configuração",
+        "conteudo": "Se tiver dificuldade, nossa equipe orienta por WhatsApp. Enviamos prints e vídeos quando necessário para você concluir a instalação."
+      }
+    ]
+  },
+  {
+    "slug": "ativacao-de-conta",
+    "nome": "Ativação de conta",
+    "resumo": "Credenciais liberadas em poucos minutos após o pagamento ou solicitação de teste.",
+    "topicos": [
+      {
+        "nivel": "h2",
+        "titulo": "Como recebo o acesso",
+        "conteudo": "Após confirmar o pagamento ou preencher o teste grátis, você recebe usuário e senha por e-mail. O processo é automático na maioria dos casos.\n\nGuarde suas credenciais em local seguro e não compartilhe além do limite de conexões do seu plano."
+      }
+    ]
+  },
+  {
+    "slug": "suporte-tecnico",
+    "nome": "Suporte técnico",
+    "resumo": "Equipe disponível para dúvidas sobre planos, instalação e uso do aplicativo.",
+    "topicos": [
+      {
+        "nivel": "h2",
+        "titulo": "Canais de atendimento",
+        "conteudo": "Atendemos por WhatsApp e e-mail, de segunda a sábado. Para assinantes com acesso exclusivo, use a página de suporte com seu e-mail cadastrado.\n\nTempo médio de resposta: poucas horas em dias úteis."
+      }
+    ]
+  },
+  {
+    "slug": "multiplataforma",
+    "nome": "Multiplataforma",
+    "resumo": "Use em Android, TV Box, Fire TV e Smart TV com 1 ou 2 conexões simultâneas.",
+    "topicos": [
+      {
+        "nivel": "h2",
+        "titulo": "Quantas conexões preciso",
+        "conteudo": "Planos com 1 conexão servem para um aparelho por vez. Com 2 conexões, você pode assistir em dois dispositivos ao mesmo tempo — ideal para famílias.\n\nConsulte a página de planos para comparar preços e períodos."
+      }
+    ]
+  }
+]

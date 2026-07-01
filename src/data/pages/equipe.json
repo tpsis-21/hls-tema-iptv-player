@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "title": "Nossa equipe — Meu Player",
+    "description": "Conheça o time de suporte dedicado a ajudar na instalação e no uso do aplicativo."
+  },
+  "blocks": [
+    {
+      "type": "pageHeader",
+      "props": {
+        "title": "Equipe de suporte",
+        "description": "Pessoas reais prontas para ajudar."
+      }
+    },
+    {
+      "type": "equipe",
+      "props": {
+        "eyebrow": "Quem atende você",
+        "title": "Suporte especializado em instalação e planos.",
+        "members": [
+          {
+            "name": "Equipe de ativação",
+            "role": "Liberação de credenciais",
+            "photo": "/images/team-1.jpg"
+          },
+          {
+            "name": "Suporte técnico",
+            "role": "Instalação e configuração",
+            "photo": "/images/team-2.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "type": "ctaContato",
+      "props": {
+        "eyebrow": "Precisa de ajuda?",
+        "title": "Fale com nosso suporte.",
+        "services": ["WhatsApp", "E-mail", "Teste grátis", "Download"]
+      }
+    }
+  ]
+}

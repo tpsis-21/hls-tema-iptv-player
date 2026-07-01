@@ -1,0 +1,36 @@
+{
+  "name": "Meu Player",
+  "segmento": "Entretenimento digital",
+  "schemaType": "SoftwareApplication",
+  "postUrlPrefix": "",
+  "description": "Acesso digital com catálogo completo, ativação rápida e suporte especializado. Compatível com Android, Android TV, Fire TV e Smart TV.",
+  "ctaLabel": "Teste grátis",
+  "phone": "",
+  "whatsapp": "5511999999999",
+  "email": "contato@exemplo.com.br",
+  "address": "Atendimento online — Brasil",
+  "hours": "Segunda a Sábado, 9h às 22h",
+  "social": {
+    "instagram": "#",
+    "facebook": "#",
+    "youtube": "#"
+  },
+  "product": {
+    "appName": "Meu Player",
+    "playStoreId": "com.exemplo.player",
+    "guruUrl": "https://meu.guru/exemplo",
+    "downloaderCodeGeneral": "0000000",
+    "downloaderCodeTvBox": "0000000"
+  },
+  "nap": {
+    "streetAddress": "Atendimento online",
+    "addressLocality": "Brasil",
+    "addressRegion": "BR",
+    "postalCode": "00000-000",
+    "country": "BR",
+    "latitude": -14.235,
+    "longitude": -51.9253,
+    "priceRange": "$$",
+    "mapEmbed": ""
+  }
+}

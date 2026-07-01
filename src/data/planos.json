@@ -1,0 +1,104 @@
+{
+  "intro": "Quanto maior o período, maior o desconto. Todos os planos incluem os mesmos recursos.",
+  "connectionOptions": [1, 2],
+  "features": {
+    "1": [
+      "Milhares de conteúdos",
+      "1 conexão simultânea",
+      "Catálogo variado",
+      "Suporte via WhatsApp",
+      "Ativação imediata"
+    ],
+    "2": [
+      "Milhares de conteúdos",
+      "2 conexões simultâneas",
+      "Catálogo variado",
+      "Suporte via WhatsApp",
+      "Ativação imediata"
+    ]
+  },
+  "plans": [
+    {
+      "id": "mensal",
+      "months": 1,
+      "connections": 1,
+      "priceCents": 3000,
+      "popular": false,
+      "title": "Plano Mensal",
+      "description": "Ideal para começar",
+      "checkoutPath": "/checkout?plano=mensal",
+      "caktoUrl": ""
+    },
+    {
+      "id": "trimestral",
+      "months": 3,
+      "connections": 1,
+      "priceCents": 8100,
+      "popular": true,
+      "title": "Plano Trimestral",
+      "checkoutPath": "/checkout?plano=trimestral",
+      "caktoUrl": ""
+    },
+    {
+      "id": "semestral",
+      "months": 6,
+      "connections": 1,
+      "priceCents": 15300,
+      "popular": false,
+      "title": "Plano Semestral",
+      "checkoutPath": "/checkout?plano=semestral",
+      "caktoUrl": ""
+    },
+    {
+      "id": "anual",
+      "months": 12,
+      "connections": 1,
+      "priceCents": 28800,
+      "popular": false,
+      "title": "Plano Anual",
+      "checkoutPath": "/checkout?plano=anual",
+      "caktoUrl": ""
+    },
+    {
+      "id": "mensal-2",
+      "months": 1,
+      "connections": 2,
+      "priceCents": 5100,
+      "popular": false,
+      "title": "2 Conexões — 1 mês",
+      "description": "Ideal para compartilhar",
+      "checkoutPath": "/checkout?plano=mensal&conexoes=2",
+      "caktoUrl": ""
+    },
+    {
+      "id": "trimestral-2",
+      "months": 3,
+      "connections": 2,
+      "priceCents": 13500,
+      "popular": false,
+      "title": "2 Conexões — 3 meses",
+      "checkoutPath": "/checkout?plano=trimestral&conexoes=2",
+      "caktoUrl": ""
+    },
+    {
+      "id": "semestral-2",
+      "months": 6,
+      "connections": 2,
+      "priceCents": 25200,
+      "popular": false,
+      "title": "2 Conexões — 6 meses",
+      "checkoutPath": "/checkout?plano=semestral&conexoes=2",
+      "caktoUrl": ""
+    },
+    {
+      "id": "anual-2",
+      "months": 12,
+      "connections": 2,
+      "priceCents": 46800,
+      "popular": false,
+      "title": "2 Conexões — 12 meses",
+      "checkoutPath": "/checkout?plano=anual&conexoes=2",
+      "caktoUrl": ""
+    }
+  ]
+}

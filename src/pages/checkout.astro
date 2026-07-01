@@ -1,0 +1,29 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CheckoutForm from '../components/iptv/CheckoutForm';
+import ProductOffersSchema from '../components/seo/ProductOffersSchema.astro';
+import planosFile from '../data/planos.json';
+import integrationsFile from '../data/integrations.json';
+import site from '../data/siteConfig.json';
+import { enrichPlans, normalizePaymentRouting, normalizeRawPlan } from '../lib/planos';
+
+const rawPlans = planosFile.plans.map((p) => normalizeRawPlan(p as Record<string, unknown>));
+const planos = enrichPlans(rawPlans);
+const paymentRouting = normalizePaymentRouting(integrationsFile.paymentRouting);
+const plano = Astro.url.searchParams.get('plano');
+const conexoes = Astro.url.searchParams.get('conexoes');
+---
+<BaseLayout title={`Checkout — ${site.name}`} description={`Finalize sua assinatura ${site.name}.`}>
+  <ProductOffersSchema planos={planos} />
+  <section class="py-16">
+    <div class="container-x">
+      <CheckoutForm
+        client:load
+        planos={planos}
+        paymentRouting={paymentRouting}
+        initialPlano={plano}
+        initialConexoes={conexoes}
+      />
+    </div>
+  </section>
+</BaseLayout>

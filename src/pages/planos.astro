@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PlanosTabs from '../components/iptv/PlanosTabs';
+import ProductOffersSchema from '../components/seo/ProductOffersSchema.astro';
+import planosFile from '../data/planos.json';
+import site from '../data/siteConfig.json';
+import { enrichPlans, normalizeRawPlan } from '../lib/planos';
+
+const rawPlans = planosFile.plans.map((p) => normalizeRawPlan(p as Record<string, unknown>));
+const planos = enrichPlans(rawPlans);
+---
+<BaseLayout title={`Planos — ${site.name}`} description={`Confira os planos de ${site.name} com descontos progressivos e ativação rápida.`}>
+  <ProductOffersSchema planos={planos} />
+  <section class="py-16">
+    <div class="container-x">
+      <header class="text-center max-w-2xl mx-auto mb-12">
+        <p class="text-sm font-semibold text-primary uppercase tracking-wide mb-2">Planos</p>
+        <h1 class="text-3xl md:text-4xl font-bold text-ink mb-4">Escolha o período ideal</h1>
+        <p class="text-ink-muted">Quanto maior o período, maior o desconto. Todos incluem os mesmos recursos.</p>
+      </header>
+      <PlanosTabs client:load planos={planos} intro={planosFile.intro} features={planosFile.features} />
+      <p class="text-center mt-12 text-sm text-ink-muted">
+        Prefere experimentar antes? <a href="/teste-gratis" class="text-primary font-semibold hover:underline">Solicite teste grátis</a>
+      </p>
+    </div>
+  </section>
+</BaseLayout>

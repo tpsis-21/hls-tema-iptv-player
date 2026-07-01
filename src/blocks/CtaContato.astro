@@ -1,0 +1,62 @@
+---
+import site from '../data/siteConfig.json';
+interface Props { eyebrow?: string; title: string; services?: string[]; origem?: string; }
+const { eyebrow, title, services = [], origem } = Astro.props;
+---
+<section id="contato" class="section">
+  <div class="container-x grid gap-10 lg:grid-cols-2 items-start">
+    <div>
+      {eyebrow && <span class="eyebrow">{eyebrow}</span>}
+      <h2 class="text-3xl md:text-4xl">{title}</h2>
+      <ul class="mt-6 space-y-3 text-ink-muted">
+        <li><span class="font-semibold text-ink">Telefone:</span> {site.phone}</li>
+        <li><span class="font-semibold text-ink">E-mail:</span> {site.email}</li>
+        <li><span class="font-semibold text-ink">Endereço:</span> {site.address}</li>
+        <li><span class="font-semibold text-ink">Horário:</span> {site.hours}</li>
+      </ul>
+    </div>
+    <form action="/api/subscribe" method="POST" class="card p-6 grid gap-4">
+      {origem && <input type="hidden" name="origem" value={origem} />}
+      <div class="grid sm:grid-cols-2 gap-4">
+        <input name="nome" required placeholder="Seu nome" aria-label="Seu nome" class="rounded-xl border border-border bg-surface px-4 py-3 min-h-[44px]" />
+        <input name="telefone" required placeholder="Telefone / WhatsApp" aria-label="Telefone ou WhatsApp" class="rounded-xl border border-border bg-surface px-4 py-3 min-h-[44px]" />
+      </div>
+      <input name="email" type="email" placeholder="E-mail" aria-label="E-mail" class="rounded-xl border border-border bg-surface px-4 py-3 min-h-[44px]" />
+      <select name="servico" aria-label="Serviço de interesse" class="rounded-xl border border-border bg-surface px-4 py-3 min-h-[44px] text-ink-muted">
+        <option value="">Serviço de interesse</option>
+        {services.map((s) => <option value={s}>{s}</option>)}
+      </select>
+      <textarea name="mensagem" rows="3" placeholder="Mensagem (opcional)" aria-label="Mensagem (opcional)" class="rounded-xl border border-border bg-surface px-4 py-3"></textarea>
+      <button type="submit" class="btn-accent w-full">{site.ctaLabel || 'Pedir orçamento'}</button>
+    </form>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll('form[action="/api/subscribe"]').forEach((form) => {
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const btn = form.querySelector('button[type="submit"]');
+      const data = Object.fromEntries(new FormData(form).entries());
+      if (btn) btn.disabled = true;
+      try {
+        const r = await fetch('/api/subscribe', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(data),
+        });
+        if (!r.ok) throw new Error();
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', 'contact', { method: 'form' });
+        } else {
+          window.dataLayer = window.dataLayer || [];
+          window.dataLayer.push({ event: 'contact', method: 'form' });
+        }
+        form.innerHTML = '<p class="text-ink font-medium py-4">Recebemos seu contato! Em breve a gente retorna.</p>';
+      } catch {
+        if (btn) btn.disabled = false;
+        alert('Não foi possível enviar agora. Tente novamente ou ligue para a gente.');
+      }
+    });
+  });
+</script>

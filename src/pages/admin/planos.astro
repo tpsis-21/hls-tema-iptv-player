@@ -1,0 +1,12 @@
+---
+export const prerender = false;
+import AdminLayout from '../../layouts/AdminLayout.astro';
+import PlanosEditor from '../../components/admin/PlanosEditor';
+---
+<AdminLayout title="Planos" activeSection="planos">
+  <div class="mb-8">
+    <h1 class="text-2xl font-bold text-adm-ink">Planos e preços</h1>
+    <p class="text-adm-ink-muted mt-1">Gerencie valores, períodos, conexões e links de pagamento.</p>
+  </div>
+  <PlanosEditor client:load />
+</AdminLayout>

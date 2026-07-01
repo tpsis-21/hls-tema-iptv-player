@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import LegalDocument from '../components/legal/LegalDocument.astro';
+import terms from '../data/terms.json';
+import site from '../data/siteConfig.json';
+---
+<BaseLayout title={`${terms.title} — ${site.name}`} description={`Termos de uso de ${site.name}.`}>
+  <LegalDocument data={terms} />
+</BaseLayout>

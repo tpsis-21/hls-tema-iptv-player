@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "title": "Recursos — Meu Player",
+    "description": "Instalação guiada, ativação rápida, suporte técnico e compatibilidade com Android, TV Box, Fire TV e Smart TV."
+  },
+  "blocks": [
+    {
+      "type": "pageHeader",
+      "props": {
+        "title": "Recursos inclusos",
+        "description": "Tudo que você precisa para começar a usar."
+      }
+    },
+    {
+      "type": "servicos",
+      "props": {
+        "eyebrow": "O que oferecemos",
+        "title": "Recursos para cada etapa da sua assinatura.",
+        "items": [
+          { "title": "Catálogo completo", "text": "Milhares de conteúdos organizados e atualizados." },
+          { "title": "Multiplataforma", "text": "Android, TV Box, Fire TV e Smart TV." },
+          { "title": "Ativação rápida", "text": "Credenciais liberadas em poucos minutos." },
+          { "title": "Suporte dedicado", "text": "Equipe pronta para ajudar na instalação." }
+        ],
+        "cta": { "label": "Ver planos", "href": "/planos" }
+      }
+    },
+    {
+      "type": "porqueEscolher",
+      "props": {
+        "eyebrow": "Por que assinar",
+        "title": "Experiência pensada para sua sala.",
+        "image": "/images/why.jpg",
+        "features": [
+          { "title": "Planos flexíveis", "text": "Mensal, trimestral, semestral e anual com desconto." },
+          { "title": "1 ou 2 conexões", "text": "Use em mais de um aparelho ao mesmo tempo." },
+          { "title": "Teste sem compromisso", "text": "Experimente antes de assinar." },
+          { "title": "Guia de instalação", "text": "Passo a passo para cada dispositivo." }
+        ]
+      }
+    },
+    {
+      "type": "ctaContato",
+      "props": {
+        "eyebrow": "Dúvidas?",
+        "title": "Fale com nosso suporte ou faça um teste grátis.",
+        "services": ["Teste grátis", "WhatsApp", "E-mail", "Guia de download"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import LegalDocument from '../components/legal/LegalDocument.astro';
+import privacy from '../data/privacy.json';
+import site from '../data/siteConfig.json';
+---
+<BaseLayout title={`${privacy.title} — ${site.name}`} description={`Política de privacidade de ${site.name}.`}>
+  <LegalDocument data={privacy} />
+</BaseLayout>

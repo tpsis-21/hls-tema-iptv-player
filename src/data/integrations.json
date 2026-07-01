@@ -1,0 +1,21 @@
+{
+  "origins": {
+    "trial": "site_trial",
+    "contact": "site_contact",
+    "checkout": "site_checkout"
+  },
+  "webhooks": {
+    "trial": "",
+    "contact": "",
+    "pix": ""
+  },
+  "paymentRouting": {
+    "pix": "checkout",
+    "card": "cakto"
+  },
+  "support": {
+    "emailInbound": "",
+    "whatsappUrl": "",
+    "chatUrl": ""
+  }
+}

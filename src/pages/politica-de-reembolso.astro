@@ -1,0 +1,9 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import LegalDocument from '../components/legal/LegalDocument.astro';
+import refund from '../data/refund.json';
+import site from '../data/siteConfig.json';
+---
+<BaseLayout title={`${refund.title} — ${site.name}`} description={`Política de reembolso de ${site.name}.`}>
+  <LegalDocument data={refund} />
+</BaseLayout>

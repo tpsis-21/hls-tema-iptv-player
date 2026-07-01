@@ -1,0 +1,159 @@
+{
+  "blocks": [
+    {
+      "type": "hero",
+      "props": {
+        "eyebrow": "Acesso digital completo",
+        "title": "Conteúdo variado com ativação rápida e suporte dedicado.",
+        "lead": "Compatível com Android, Android TV, Fire TV, TV Box e Smart TV. Teste grátis antes de assinar.",
+        "cta": {
+          "label": "Teste grátis",
+          "href": "/teste-gratis"
+        },
+        "rating": {
+          "score": "4,9",
+          "count": "milhares de assinantes"
+        },
+        "doctor": {
+          "name": "Ativação imediata",
+          "role": "Suporte especializado",
+          "photo": "/images/hero-app.jpg"
+        },
+        "contact": {
+          "phone": "",
+          "hours": "Segunda a Sábado, 9h às 22h"
+        }
+      }
+    },
+    {
+      "type": "servicos",
+      "props": {
+        "eyebrow": "Recursos inclusos",
+        "title": "Tudo que você precisa em um só lugar.",
+        "items": [
+          {
+            "title": "Catálogo completo",
+            "text": "Milhares de conteúdos organizados e atualizados."
+          },
+          {
+            "title": "Multiplataforma",
+            "text": "Android, TV Box, Fire TV e Smart TV."
+          },
+          {
+            "title": "Ativação rápida",
+            "text": "Credenciais liberadas em poucos minutos."
+          },
+          {
+            "title": "Suporte dedicado",
+            "text": "Equipe pronta para ajudar na instalação."
+          }
+        ],
+        "cta": {
+          "label": "Ver planos",
+          "href": "/planos"
+        }
+      }
+    },
+    {
+      "type": "comoFunciona",
+      "props": {
+        "eyebrow": "Como funciona",
+        "title": "Três passos para começar.",
+        "steps": [
+          {
+            "n": "01",
+            "title": "Escolha o plano",
+            "text": "Selecione o período e o número de conexões."
+          },
+          {
+            "n": "02",
+            "title": "Ative sua conta",
+            "text": "Pagamento seguro e liberação automática."
+          },
+          {
+            "n": "03",
+            "title": "Instale o app",
+            "text": "Siga o guia de download e comece a usar."
+          }
+        ]
+      }
+    },
+    {
+      "type": "porqueEscolher",
+      "props": {
+        "eyebrow": "Por que assinar",
+        "title": "Experiência pensada para sua sala.",
+        "image": "/images/why.jpg",
+        "features": [
+          {
+            "title": "Planos flexíveis",
+            "text": "Mensal, trimestral, semestral e anual com desconto."
+          },
+          {
+            "title": "1 ou 2 conexões",
+            "text": "Use em mais de um aparelho ao mesmo tempo."
+          },
+          {
+            "title": "Teste sem compromisso",
+            "text": "Experimente antes de assinar."
+          },
+          {
+            "title": "Guia de instalação",
+            "text": "Passo a passo para cada dispositivo."
+          }
+        ]
+      }
+    },
+    {
+      "type": "dispositivos",
+      "props": {
+        "eyebrow": "Compatibilidade",
+        "title": "Dispositivos compatíveis",
+        "items": [
+          { "name": "Android (celular e tablet)", "icon": "📱", "note": "Instale pela Play Store ou APK oficial." },
+          { "name": "Android TV / TV Box", "icon": "📺", "note": "Downloader ou loja do dispositivo." },
+          { "name": "Amazon Fire TV", "icon": "🔥", "note": "Fire Stick e Fire TV Cube." },
+          { "name": "Smart TV", "icon": "🖥️", "note": "Modelos com Android TV ou via TV Box." }
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "props": {
+        "eyebrow": "Dúvidas frequentes",
+        "title": "Perguntas e respostas",
+        "items": [
+          {
+            "question": "Como funciona o teste grátis?",
+            "answer": "Preencha o formulário com nome, e-mail e WhatsApp. Você recebe credenciais de demonstração para avaliar o serviço antes de assinar."
+          },
+          {
+            "question": "Quantos aparelhos posso usar ao mesmo tempo?",
+            "answer": "Depende do plano escolhido: há opções com 1 ou 2 conexões simultâneas. Consulte a página de planos para comparar."
+          },
+          {
+            "question": "Como recebo o acesso após o pagamento?",
+            "answer": "Após a confirmação do pagamento, as credenciais são enviadas por e-mail em poucos minutos, junto com o guia de instalação."
+          },
+          {
+            "question": "Preciso de ajuda para instalar?",
+            "answer": "Sim. Acesse a página de download com o passo a passo por dispositivo ou fale com nosso suporte."
+          }
+        ]
+      }
+    },
+    {
+      "type": "ctaContato",
+      "props": {
+        "eyebrow": "Pronto para começar?",
+        "title": "Teste grátis ou escolha seu plano agora.",
+        "services": [
+          "Teste grátis",
+          "Planos com desconto",
+          "Suporte na instalação",
+          "Pagamento Pix ou cartão"
+        ]
+      }
+    }
+  ]
+}

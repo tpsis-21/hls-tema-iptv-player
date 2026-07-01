@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "title": "Sobre — Meu Player",
+    "description": "Conheça nossa proposta de acesso digital com planos flexíveis, ativação rápida e suporte dedicado."
+  },
+  "blocks": [
+    {
+      "type": "pageHeader",
+      "props": {
+        "title": "Sobre nós",
+        "description": "Experiência digital pensada para sua sala."
+      }
+    },
+    {
+      "type": "sobre",
+      "props": {
+        "title": "Acesso digital com suporte de verdade",
+        "text": "Oferecemos planos mensais, trimestrais, semestrais e anuais com desconto progressivo. Você pode testar grátis antes de assinar e contar com nossa equipe na instalação.",
+        "image": "/images/why.jpg"
+      }
+    },
+    {
+      "type": "numeros",
+      "props": {
+        "eyebrow": "Em números",
+        "title": "Por que assinantes escolhem nosso serviço",
+        "items": [
+          { "value": "4,9", "label": "Avaliação média" },
+          { "value": "5 min", "label": "Ativação média" },
+          { "value": "Sempre", "label": "Catálogo disponível" },
+          { "value": "100%", "label": "Suporte humano" }
+        ]
+      }
+    },
+    {
+      "type": "ctaContato",
+      "props": {
+        "eyebrow": "Pronto para começar?",
+        "title": "Teste grátis ou escolha seu plano.",
+        "services": ["Teste grátis", "Planos com desconto", "Guia de instalação", "Suporte dedicado"]
+      }
+    }
+  ]
+}

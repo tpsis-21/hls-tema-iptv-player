@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TrialForm from '../components/iptv/TrialForm';
+import site from '../data/siteConfig.json';
+---
+<BaseLayout title={`Teste grátis — ${site.name}`} description={`Solicite teste grátis do ${site.name} sem cartão de crédito.`}>
+  <section class="py-16">
+    <div class="container-x max-w-3xl">
+      <header class="text-center mb-10">
+        <h1 class="text-3xl font-bold text-ink mb-3">Teste grátis</h1>
+        <p class="text-ink-muted">Experimente antes de assinar. Ativação rápida e suporte na instalação.</p>
+      </header>
+      <TrialForm client:load productName={site.name} />
+    </div>
+  </section>
+</BaseLayout>

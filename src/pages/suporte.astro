@@ -1,0 +1,59 @@
+---
+export const prerender = false;
+
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SuporteForm from '../components/iptv/SuporteForm';
+import site from '../data/siteConfig.json';
+import integrations from '../data/integrations.json';
+import {
+  isSupportAccessGateActive,
+  isSupportUnlocked,
+} from '../lib/support-access-token';
+
+const secret = (import.meta.env.SUPPORT_ACCESS_SECRET || '').trim();
+const gateActive = isSupportAccessGateActive(secret);
+const token = Astro.url.searchParams.get('t') || undefined;
+const channelsUnlocked = isSupportUnlocked(token, secret);
+
+const supportInbox = integrations.support?.emailInbound?.trim() || '';
+const whatsappUrl = channelsUnlocked ? integrations.support?.whatsappUrl?.trim() || '' : '';
+const chatUrl = channelsUnlocked ? integrations.support?.chatUrl?.trim() || '' : '';
+const mailtoEmail = channelsUnlocked && supportInbox ? supportInbox : site.email;
+---
+<BaseLayout title={`Suporte — ${site.name}`} description="Central de suporte para clientes." noindex>
+  <section class="py-16">
+    <div class="container-x max-w-3xl">
+      <header class="text-center mb-10">
+        <h1 class="text-3xl md:text-4xl font-bold text-ink mb-4">Central de Suporte</h1>
+        <p class="text-ink-muted">
+          {channelsUnlocked
+            ? 'Atendimento direto para clientes. Preencha os dados e escolha um canal.'
+            : 'WhatsApp e e-mail prioritário aparecem com o link válido (?t=) do e-mail de confirmação.'}
+        </p>
+        {!channelsUnlocked && gateActive && (
+          <p class="mt-4 text-sm text-amber-800 bg-amber-50 border border-amber-200 rounded-lg px-4 py-3">
+            Use o link completo do e-mail (com <code>?t=...</code>) ou cole o código no formulário abaixo.
+            Sem o código, use o <a href="/contato" class="text-primary font-semibold underline">contato público</a>.
+          </p>
+        )}
+      </header>
+
+      <div class="card p-6 md:p-8">
+        <SuporteForm
+          client:load
+          whatsappUrl={whatsappUrl}
+          chatUrl={chatUrl}
+          mailtoEmail={mailtoEmail}
+          channelsUnlocked={channelsUnlocked}
+          showPriorityChannelCopy={channelsUnlocked && Boolean(supportInbox)}
+        />
+      </div>
+
+      <div class="mt-8 text-center text-sm text-ink-muted">
+        <a href="/download" class="text-primary font-semibold hover:underline">Guia de instalação</a>
+        {' · '}
+        <a href="/planos" class="text-primary font-semibold hover:underline">Ver planos</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

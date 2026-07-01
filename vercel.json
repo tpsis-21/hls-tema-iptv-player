@@ -1,0 +1,9 @@
+{
+  "rewrites": [],
+  "headers": [
+    {
+      "source": "/api/health",
+      "headers": [{ "key": "Cache-Control", "value": "no-store" }]
+    }
+  ]
+}

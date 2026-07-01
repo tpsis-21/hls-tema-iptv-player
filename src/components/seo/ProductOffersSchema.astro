@@ -1,0 +1,35 @@
+---
+import type { PublicPlan } from '../lib/planos';
+import site from '../../data/siteConfig.json';
+
+interface Props {
+  planos: PublicPlan[];
+  pageUrl?: string;
+}
+
+const { planos, pageUrl } = Astro.props;
+const base = Astro.site ? new URL(Astro.site).origin : Astro.url.origin;
+
+const graph = planos.map((plan) => ({
+  '@type': 'Product',
+  name: `${site.name} — ${plan.title}`,
+  description:
+    plan.description ||
+    `Assinatura de ${plan.months} mês(es) com ${plan.connections} conexão(ões) simultânea(s).`,
+  brand: { '@type': 'Brand', name: site.name },
+  offers: {
+    '@type': 'Offer',
+    price: (plan.priceCents / 100).toFixed(2),
+    priceCurrency: 'BRL',
+    availability: 'https://schema.org/InStock',
+    url: new URL(plan.checkoutPath, base).href,
+    priceValidUntil: new Date(Date.now() + 90 * 24 * 60 * 60 * 1000).toISOString().slice(0, 10),
+  },
+}));
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': graph,
+};
+---
+<script type="application/ld+json" set:html={JSON.stringify(schema)} />

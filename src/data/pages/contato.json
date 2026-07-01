@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "title": "Contato — Meu Player",
+    "description": "Fale conosco por WhatsApp ou e-mail. Tire dúvidas sobre planos, teste grátis e instalação do aplicativo."
+  },
+  "blocks": [
+    {
+      "type": "pageHeader",
+      "props": {
+        "title": "Contato",
+        "description": "Estamos prontos para ajudar."
+      }
+    },
+    {
+      "type": "ctaContato",
+      "props": {
+        "eyebrow": "Fale conosco",
+        "title": "Dúvidas sobre planos ou instalação?",
+        "services": ["WhatsApp", "E-mail", "Teste grátis", "Página de download"]
+      }
+    }
+  ]
+}
